@@ -2,7 +2,7 @@ Pasos de subida y test de los programadores:
 
 1. Cada programador tiene asignada una tarea correspondiente (**ticket**) y una **rama**.
 
-2. Cuando el programador relize esa tarea:
+2. Cuando el programador realize esa tarea:
 
    *  Subir a su rama (**feature#**)
 
